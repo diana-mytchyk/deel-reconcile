@@ -1,0 +1,18 @@
+# секреты / авторизация — НИКОГДА не коммитить
+credentials.json
+token.json
+*.pem
+*.key
+sa.json
+service-account*.json
+
+# выгрузки отчётов могут содержать суммы/данные
+*.csv
+*.json
+!package.json
+
+# питон
+__pycache__/
+*.pyc
+.venv/
+venv/
